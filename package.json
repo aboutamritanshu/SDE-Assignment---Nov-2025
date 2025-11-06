@@ -1,0 +1,6 @@
+{
+  "name": "saralweb-assignment",
+  "version": "1.0.0",
+  "main": "mergeTimeRanges.js",
+  "type": "commonjs"
+}
